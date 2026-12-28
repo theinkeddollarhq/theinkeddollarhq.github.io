@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The Inked Dollar — Simple Money Math &amp; Free Money Animal Calculator</title>
+  <meta name="description" content="Illustrated personal finance guides, plain-English economic news, and the free Money Animal Financial Health Calculator from The Inked Dollar." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,800;9..144,900&family=JetBrains+Mono:wght@700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand-link" href="index.html">
+        <img src="assets/avatar.png" alt="Buck mascot of The Inked Dollar" />
+        <span class="brand-name">The Inked Dollar</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="#money-animal-app">Money Animal Quiz</a>
+        <a href="#meet-buck">Meet Buck</a>
+        <a href="articles/72-month-car-loan-trap.html">Guides</a>
+        <a href="news.html">Money Pulse</a>
+        <a href="about.html">About</a>
+      </nav>
+
+      <div class="social-row" aria-label="Social channels">
+        <a class="social-btn" href="https://www.youtube.com/@TheInkedDollarHQ" target="_blank" rel="noopener" aria-label="YouTube">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.3 31.3 0 0 0 0 12a31.3 31.3 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1c.3-1.9.5-3.8.5-5.8s-.2-3.9-.5-5.8ZM9.6 15.6V8.4l6.2 3.6-6.2 3.6Z"/></svg>
+        </a>
+        <a class="social-btn" href="https://www.instagram.com/theinkeddollar/" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+        </a>
+        <a class="social-btn" href="https://www.tiktok.com/@theinkeddollarhq" target="_blank" rel="noopener" aria-label="TikTok">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.5 7.3a4.9 4.9 0 0 1-3.3-1.4A4.8 4.8 0 0 1 14.8 2h-3.4v13.2a2.9 2.9 0 1 1-2-2.7V9a6.4 6.4 0 1 0 5.4 6.3V8.6a8.2 8.2 0 0 0 4.7 1.5V7.3Z"/></svg>
+        </a>
+        <a class="social-btn" href="https://web.facebook.com/profile.php?id=61597793655935" target="_blank" rel="noopener" aria-label="Facebook">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5Z"/></svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-frame">
+          <div>
+            <h1>Money Explained So Simply Anyone Can Beat the Traps</h1>
+            <p class="hero-lead">
+              Hand-inked stories, plain-English economic news, and zero-jargon calculators starring Buck. Check your friendly Money Animal rank in 30 seconds or dive into our latest episode.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#money-animal-app">Find Your Money Animal</a>
+              <a class="btn btn-red" href="https://youtu.be/b9GGQqGpSGs" target="_blank" rel="noopener">Watch Episode 1 on YouTube</a>
+            </div>
+          </div>
+          <div class="hero-art">
+            <div class="speech-tag">No spreadsheets. Zero judgment!</div>
+            <img class="hero-buck" src="assets/mascot/celebrating.png" alt="Buck, the animated dollar mascot celebrating" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Signature Interactive App: Money Animal Calculator -->
+    <section class="section" id="money-animal-app">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>What&rsquo;s Your Money Animal?</h2>
+            <p class="section-sub">
+              Plug in rough monthly numbers to see where you stand across 6 friendly, respectful animal stages—plus 3 practical moves to level up next.
+            </p>
+          </div>
+        </div>
+
+        <div class="calc-layout">
+          <form class="ink-panel" id="animal-calc-form" onsubmit="return false;">
+            <div class="preset-row" aria-label="Quick sample budgets">
+              <button type="button" class="preset-chip" data-preset="alex">Try Alex (72-Mo Loan)</button>
+              <button type="button" class="preset-chip" data-preset="jordan">Try Jordan (20/4/10 Rule)</button>
+              <button type="button" class="preset-chip" data-preset="reset">Reset Numbers</button>
+            </div>
+
+            <div class="field-grid">
+              <div class="field">
+                <label for="in-income">Monthly Take-Home Pay ($)</label>
+                <input class="input-ink" id="in-income" type="number" min="100" step="50" value="4500" />
+                <small>After taxes, all household income</small>
+              </div>
+
+              <div class="field">
+                <label for="in-essentials">Monthly Essentials ($)</label>
+                <input class="input-ink" id="in-essentials" type="number" min="0" step="50" value="2500" />
+                <small>Rent/mortgage, groceries, utilities</small>
+              </div>
+
+              <div class="field">
+                <label for="in-debt">Monthly Debt Payments ($)</label>
+                <input class="input-ink" id="in-debt" type="number" min="0" step="25" value="450" />
+                <small>Car loans, cards, personal loans</small>
+              </div>
+
+              <div class="field">
+                <label for="in-savings">Monthly Savings &amp; Investing ($)</label>
+                <input class="input-ink" id="in-savings" type="number" min="0" step="25" value="650" />
+                <small>Cash savings, 401(k), index funds</small>
+              </div>
+
+              <div class="field field-full">
+                <label for="in-ef">Emergency Cash Cushion (Months of Essentials)</label>
+                <div class="range-wrap">
+                  <input id="in-ef" type="range" min="0" max="12" step="1" value="3" />
+                  <span class="range-val" id="ef-val">3 mo</span>
+                </div>
+              </div>
+
+              <div class="field field-full">
+                <label for="in-cc">High-Interest Credit Card Balance</label>
+                <select class="select-ink" id="in-cc">
+                  <option value="paid" selected>Paid in full every month (or none)</option>
+                  <option value="small">Small balance I pay down steadily</option>
+                  <option value="working">Carrying a balance I am working to clear</option>
+                </select>
+              </div>
+            </div>
+
+            <p class="privacy-note">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 1 1 8 0v4"/></svg>
+              <span>100% private: calculated directly in your browser. Zero numbers are saved or sent anywhere.</span>
+            </p>
+          </form>
+
+          <div class="animal-stage" aria-live="polite">
+            <div class="animal-top">
+              <div class="animal-medallion" id="res-medallion"></div>
+              <div>
+                <h3 class="animal-title" id="res-name">The Resilient Beaver</h3>
+                <p class="animal-subtitle" id="res-sub">Building a Solid Financial Dam</p>
+                <div class="score-pill">
+                  <span>Score:</span>
+                  <span id="res-score">72 / 100</span>
+                </div>
+              </div>
+            </div>
+
+            <p class="animal-story" id="res-story"></p>
+
+            <div class="gauges">
+              <div class="gauge-item">
+                <div class="gauge-head"><span>Savings Rate</span><span id="g-save-val">14%</span></div>
+                <div class="gauge-bar"><div class="gauge-fill" id="g-save-bar" style="width:56%"></div></div>
+              </div>
+              <div class="gauge-item">
+                <div class="gauge-head"><span>Debt Load</span><span id="g-debt-val">10%</span></div>
+                <div class="gauge-bar"><div class="gauge-fill" id="g-debt-bar" style="width:28%"></div></div>
+              </div>
+              <div class="gauge-item">
+                <div class="gauge-head"><span>Emergency Cushion</span><span id="g-ef-val">3 mos</span></div>
+                <div class="gauge-bar"><div class="gauge-fill" id="g-ef-bar" style="width:50%"></div></div>
+              </div>
+              <div class="gauge-item">
+                <div class="gauge-head"><span>Monthly Breathing Room</span><span id="g-margin-val">34%</span></div>
+                <div class="gauge-bar"><div class="gauge-fill" id="g-margin-bar" style="width:80%"></div></div>
+              </div>
+            </div>
+
+            <ul class="tips-list" id="res-tips"></ul>
+
+            <div class="animal-actions">
+              <button type="button" class="btn btn-green" id="btn-download-card">Download Share Card (PNG)</button>
+              <button type="button" class="btn btn-cream" id="btn-copy-result">Copy Result Text</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="tier-strip" aria-label="Six Money Animal stages">
+          <div class="tier-chip" data-animal="hatchling">Hatchling<span>0-29 pts</span></div>
+          <div class="tier-chip" data-animal="squirrel">Squirrel<span>30-49 pts</span></div>
+          <div class="tier-chip" data-animal="fox">Clever Fox<span>50-64 pts</span></div>
+          <div class="tier-chip" data-animal="beaver">Beaver<span>65-79 pts</span></div>
+          <div class="tier-chip" data-animal="owl">Wise Owl<span>80-91 pts</span></div>
+          <div class="tier-chip" data-animal="eagle">Golden Eagle<span>92-100 pts</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Episode 1 -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Latest Episode: The 72-Month Car Loan Trap</h2>
+            <p class="section-sub">Meet Alex and Jordan—same $40,000 car model, two wildly different 6-year receipts.</p>
+          </div>
+          <a class="btn btn-cream" href="articles/72-month-car-loan-trap.html">Read Full Guide + Car Calculator</a>
+        </div>
+
+        <div class="video-split">
+          <div class="video-frame">
+            <div class="yt-facade" data-video-id="b9GGQqGpSGs" data-title="How a 72-Month Car Loan Quietly Drains Your Paycheck — The Inked Dollar">
+              <img class="yt-thumb" src="assets/ep01_thumb.png" alt="Episode 1 thumbnail: How a 72-Month Car Loan Quietly Drains Your Paycheck" />
+              <button type="button" class="yt-play-trigger" aria-label="Play Episode 1 on YouTube">
+                <span class="yt-play-circle">
+                  <svg width="34" height="34" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6,4 20,12 6,20"/></svg>
+                </span>
+                <span class="yt-play-caption">Play Episode 01 (10:07)</span>
+              </button>
+            </div>
+          </div>
+          <div class="ink-panel ink-panel-tint-gold">
+            <h3 style="font-family:var(--font-display);font-size:1.7rem;margin:0 0 12px;line-height:1.12;">Why a $754 Payment Quietly Costs $54,290</h3>
+            <p style="margin:0 0 16px;color:var(--sepia);font-weight:600;">
+              When a dealership stretches a $43,610 loan (7.5% APR) from 4 years to 6 years, the monthly bill drops $300—while handing the bank $3,676 in extra interest and trapping zero-down buyers underwater for 3 straight years.
+            </p>
+            <p style="margin:0 0 22px;font-weight:700;">
+              Includes primary data from Experian, Federal Reserve G.19, CARFAX, Kelley Blue Book, and Edmunds—plus an interactive 48 vs. 72-month calculator inside the guide.
+            </p>
+            <a class="btn btn-primary" href="articles/72-month-car-loan-trap.html">Open Guide &amp; Car Calculator</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Meet Buck: Character Bio & All 37 Cuphead Emotions -->
+    <section class="section" id="meet-buck">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Meet Buck: The Living Dollar Behind Every Story</h2>
+            <p class="section-sub">
+              Buck is a hand-inked 1930s rubber-hose dollar bill who shrinks under inflation, sweats over hidden fees, puts on shades when his budget is sorted, and reacts to every money trap so you don&rsquo;t have to learn the hard way. Click any of Buck&rsquo;s 37 emotions below.
+            </p>
+          </div>
+          <button type="button" class="btn btn-primary" id="buck-random-btn">Surprise Emotion</button>
+        </div>
+
+        <div class="buck-stage-grid">
+          <aside class="buck-spotlight" aria-live="polite">
+            <div class="buck-spot-frame">
+              <img id="buck-spot-img" src="assets/mascot/cool_milkshake.png" alt="Buck mascot — Cool Milkshake" />
+            </div>
+            <div class="buck-spot-meta">
+              <span class="buck-mood-pill" id="buck-spot-mood">Chill</span>
+              <span class="buck-code-pill" id="buck-spot-id">#cool_milkshake</span>
+            </div>
+            <h3 id="buck-spot-name">Cool Milkshake</h3>
+            <p id="buck-spot-desc">Shades on, sipping a strawberry milkshake — enjoying life debt-free.</p>
+            <ul class="buck-bio-facts">
+              <li>Species: Vintage hand-inked $1 bill (1930s rubber-hose style)</li>
+              <li>Weaknesses: 72-month car loans, 29% APR cards, and quiet inflation</li>
+              <li>Superpower: Translating official Fed &amp; consumer data into plain English</li>
+            </ul>
+            <a class="btn btn-cream" href="#money-animal-app">Test Your Budget With Buck</a>
+          </aside>
+
+          <div>
+            <div class="buck-controls">
+              <div class="buck-filters" role="group" aria-label="Filter Buck emotions">
+                <button type="button" class="buck-filter is-active" data-cat="all">All (37)</button>
+                <button type="button" class="buck-filter" data-cat="emotions">Emotions</button>
+                <button type="button" class="buck-filter" data-cat="thinking">Thinking</button>
+                <button type="button" class="buck-filter" data-cat="money">Money States</button>
+                <button type="button" class="buck-filter" data-cat="lifestyle">Lifestyle</button>
+                <button type="button" class="buck-filter" data-cat="action">Action</button>
+              </div>
+              <span class="buck-count" id="buck-count">37 of 37 emotions</span>
+            </div>
+            <div class="buck-grid" id="buck-grid"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Money Pulse News Preview -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Money Pulse: Economy News in Plain English</h2>
+            <p class="section-sub">Short, original takes explaining what official economic reports actually mean for your monthly budget.</p>
+          </div>
+          <a class="btn btn-cream" href="news.html">View All Money Pulse Notes</a>
+        </div>
+
+        <div class="news-list">
+          <article class="news-row">
+            <div class="news-date">DEC 2026<br/>AUTO LOANS</div>
+            <div>
+              <h3>Average U.S. New-Car Terms Hover Near 70 Months</h3>
+              <p>Experian automotive finance reports show buyers routinely stretching car loans close to six years to keep monthly bills near $765—dramatically increasing negative-equity risk on trade-ins.</p>
+            </div>
+            <a class="btn btn-cream" href="news.html#auto-terms">Read Note</a>
+          </article>
+
+          <article class="news-row">
+            <div class="news-date">DEC 2026<br/>FED RATES</div>
+            <div>
+              <h3>What Commercial Bank Auto &amp; Card Rates Mean for Borrowers</h3>
+              <p>Federal Reserve G.19 consumer credit tables show why walking into a dealership with a credit union pre-approval matters more when commercial rates sit above 7%.</p>
+            </div>
+            <a class="btn btn-cream" href="news.html#fed-g19">Read Note</a>
+          </article>
+
+          <article class="news-row">
+            <div class="news-date">COMING UP<br/>EPISODE 02</div>
+            <div>
+              <h3>Next Deep Dive: The Credit Card Minimum Payment Trap</h3>
+              <p>Why paying only the minimum on a typical 20%+ APR card stretches a modest balance into years of interest—and the two simplest payoff methods compared side by side.</p>
+            </div>
+            <a class="btn btn-cream" href="news.html#card-trap">Preview</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>The Inked Dollar</h3>
+          <p>Simple illustrated stories about how money, loans, inflation, and everyday financial traps work—made for everyone, with zero jargon and verified public data.</p>
+        </div>
+        <div>
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="index.html#money-animal-app">Money Animal Calculator</a></li>
+            <li><a href="articles/72-month-car-loan-trap.html">72-Month Car Loan Guide</a></li>
+            <li><a href="news.html">Money Pulse News</a></li>
+            <li><a href="about.html">About &amp; Editorial Standards</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Channels &amp; Legal</h3>
+          <ul>
+            <li><a href="https://www.youtube.com/@TheInkedDollarHQ" target="_blank" rel="noopener">YouTube (@TheInkedDollarHQ)</a></li>
+            <li><a href="https://www.instagram.com/theinkeddollar/" target="_blank" rel="noopener">Instagram (@theinkeddollar)</a></li>
+            <li><a href="https://www.tiktok.com/@theinkeddollarhq" target="_blank" rel="noopener">TikTok (@theinkeddollarhq)</a></li>
+            <li><a href="https://web.facebook.com/profile.php?id=61597793655935" target="_blank" rel="noopener">Facebook (The Inked Dollar)</a></li>
+            <li><a href="privacy.html">Privacy Policy</a> &middot; <a href="disclaimer.html">Disclaimer</a> &middot; <a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 The Inked Dollar. Educational content only—not personalized financial, investment, tax, or legal advice.</span>
+        <span>Contact: theinkeddollar@gmail.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="animals.js"></script>
+  <script src="buck.js"></script>
+</body>
+</html>

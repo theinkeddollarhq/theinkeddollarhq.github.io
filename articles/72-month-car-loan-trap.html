@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>How a 72-Month Car Loan Quietly Drains Your Paycheck — The Inked Dollar</title>
+  <meta name="description" content="Alex vs. Jordan: real U.S. auto loan numbers, 3-year underwater depreciation curves, the 20/4/10 car rule, and an interactive 48 vs. 72-month car loan calculator." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,800;9..144,900&family=JetBrains+Mono:wght@700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand-link" href="../index.html">
+        <img src="../assets/avatar.png" alt="Buck mascot of The Inked Dollar" />
+        <span class="brand-name">The Inked Dollar</span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="../index.html">Home</a>
+        <a href="../index.html#money-animal-app">Money Animal Quiz</a>
+        <a href="72-month-car-loan-trap.html" aria-current="page">Guides</a>
+        <a href="../news.html">Money Pulse</a>
+        <a href="../about.html">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <article class="container prose">
+      <h1>How a 72-Month Car Loan Quietly Drains Your Paycheck</h1>
+      <p style="color:var(--sepia);font-weight:700;margin-bottom:24px;">
+        Published December 28, 2026 &middot; Episode 01 Companion Guide &middot; By The Inked Dollar
+      </p>
+
+      <div class="video-frame" style="margin-bottom:30px;">
+        <div class="yt-facade" data-video-id="b9GGQqGpSGs" data-title="How a 72-Month Car Loan Quietly Drains Your Paycheck — The Inked Dollar">
+          <img class="yt-thumb" src="../assets/ep01_thumb.png" alt="Episode 1 thumbnail: How a 72-Month Car Loan Quietly Drains Your Paycheck" />
+          <button type="button" class="yt-play-trigger" aria-label="Play Episode 1 on YouTube">
+            <span class="yt-play-circle">
+              <svg width="34" height="34" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6,4 20,12 6,20"/></svg>
+            </span>
+            <span class="yt-play-caption">Play Episode 01 (10:07)</span>
+          </button>
+        </div>
+      </div>
+
+      <p>
+        Meet Alex. On a sunny Saturday morning, Alex walks into a car dealership aiming to buy a reliable $40,000 car without wrecking the family budget. Ten minutes later, a friendly salesperson slides a worksheet across the desk and asks one question: <strong>&ldquo;What monthly payment feels comfortable for you?&rdquo;</strong>
+      </p>
+      <p>
+        That single question is how the average new-car payment in the United States sits near <strong>$765 a month stretched across nearly six years</strong> (Experian State of the Automotive Finance Market), and why millions of buyers end up owing more than their car is worth even after years of on-time checks.
+      </p>
+
+      <h2>1. The $300/Month Illusion</h2>
+      <p>
+        Using real national benchmarks—an average financed amount of <strong>$43,610</strong> (Experian) and a <strong>7.5% APR</strong> sitting right inside Federal Reserve G.19 commercial bank 60–72 month new-car rate ranges—watch what happens when a finance desk stretches the loan clock on the exact same car:
+      </p>
+
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Loan Length</th>
+            <th>Monthly Payment</th>
+            <th>Total Interest</th>
+            <th>Total Paid on $43,610</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>48 Months (4 yrs)</td><td class="num">$1,054</td><td class="num">$7,003</td><td class="num">$50,613</td></tr>
+          <tr><td>60 Months (5 yrs)</td><td class="num">$874</td><td class="num">$8,821</td><td class="num">$52,431</td></tr>
+          <tr><td><strong>72 Months (6 yrs)</strong></td><td class="num">$754</td><td class="num" style="color:var(--red);">$10,680</td><td class="num">$54,290</td></tr>
+          <tr><td>84 Months (7 yrs)</td><td class="num">$669</td><td class="num" style="color:var(--red);">$12,578</td><td class="num">$56,188</td></tr>
+        </tbody>
+      </table>
+
+      <p>
+        Stretching from 4 years to 6 years drops the monthly payment by $300—yet adds <strong>+$3,676 in pure extra bank interest</strong>. You did not get a faster engine or better seats; you simply paid thousands extra to rent the same car slower.
+      </p>
+
+      <!-- Interactive Mini Car Loan Calculator -->
+      <section class="ink-panel ink-panel-tint-gold" style="margin:34px 0;">
+        <h2 style="margin-top:0;">Try the 48 vs. 72-Month Car Loan Calculator</h2>
+        <p style="margin:0 0 18px;color:var(--sepia);font-weight:600;">
+          Test your own car price (assumes ~9% rolled-in tax/title/fees unless covered by your down payment).
+        </p>
+        <div class="field-grid">
+          <div class="field">
+            <label for="car-price">Car Sticker Price ($)</label>
+            <input class="input-ink" id="car-price" type="number" min="5000" step="1000" value="40000" />
+          </div>
+          <div class="field">
+            <label for="car-down">Down Payment ($)</label>
+            <input class="input-ink" id="car-down" type="number" min="0" step="500" value="0" />
+          </div>
+          <div class="field field-full">
+            <label for="car-apr">Interest Rate (APR %)</label>
+            <input class="input-ink" id="car-apr" type="number" min="0" max="29" step="0.1" value="7.5" />
+          </div>
+        </div>
+        <div class="gauges" style="margin-top:20px;margin-bottom:0;">
+          <div class="gauge-item">
+            <div class="gauge-head"><span>48-Month Loan</span></div>
+            <div id="out-48" style="font-family:var(--font-mono);font-weight:800;font-size:1.05rem;color:var(--green);">—</div>
+          </div>
+          <div class="gauge-item">
+            <div class="gauge-head"><span>72-Month Loan</span></div>
+            <div id="out-72" style="font-family:var(--font-mono);font-weight:800;font-size:1.05rem;color:var(--red);">—</div>
+          </div>
+          <div class="gauge-item">
+            <div class="gauge-head"><span>Extra Interest for Stretching</span></div>
+            <div id="out-extra" style="font-family:var(--font-mono);font-weight:800;font-size:1.25rem;color:var(--red);">—</div>
+          </div>
+          <div class="gauge-item">
+            <div class="gauge-head"><span>Total Cash Out (72-Mo)</span></div>
+            <div id="out-total-72" style="font-family:var(--font-mono);font-weight:800;font-size:1.25rem;">—</div>
+          </div>
+        </div>
+      </section>
+
+      <h2>2. Stuck Underwater for Three Straight Years</h2>
+      <p>
+        On Month 1 of Alex&rsquo;s $754 payment, <strong>$272.56 (36.1%)</strong> goes straight to bank interest before the loan balance barely moves. Meanwhile, CARFAX and Kelley Blue Book depreciation benchmarks show brand-new vehicles dropping roughly 18%–20% in Year 1 and ~40% by Year 3.
+      </p>
+      <p>
+        By Year 3, Alex has wired <strong>$27,145</strong> to the lender—and still owes <strong>$24,240</strong> on a car worth roughly <strong>$24,000</strong>. According to Edmunds trade-in studies, roughly one in four trade-ins carry negative equity, pushing buyers into rolling leftover balances onto their next 72-month loan.
+      </p>
+
+      <h2>3. Alex vs. Jordan: The 20 / 4 / 10 Play</h2>
+      <p>
+        Instead of taking the steepest 40% depreciation drop personally, Alex&rsquo;s coworker Jordan buys the exact same model at 3 years old for <strong>$24,000</strong>, puts <strong>20% down ($4,800)</strong>, and finances <strong>$19,200</strong> over <strong>48 months</strong> at the same 7.5% rate:
+      </p>
+      <ul>
+        <li><strong>Monthly payment:</strong> $464/month (saving ~$290/month compared to Alex).</li>
+        <li><strong>Total interest paid:</strong> $3,084 vs. Alex&rsquo;s $10,680 ($7,596 saved).</li>
+        <li><strong>Paid off:</strong> Two full years earlier—with zero underwater gap.</li>
+        <li><strong>Long-term opportunity cost:</strong> Investing that $290/month difference at an illustrative 7% real annual return compounds to <strong>$25,838</strong> in 6 years, <strong>$150,959</strong> in 20 years, and <strong>$353,535</strong> over 30 years.</li>
+      </ul>
+
+      <div class="ink-panel ink-panel-tint-green" style="margin-top:34px;">
+        <h2 style="margin-top:0;">Ready to Check Your Own Budget?</h2>
+        <p style="margin:0 0 18px;font-weight:600;">
+          Compare Alex and Jordan inside our friendly, private Money Animal Calculator and see where your own numbers land.
+        </p>
+        <a class="btn btn-primary" href="../index.html#money-animal-app">Take the Money Animal Quiz</a>
+      </div>
+
+      <h2>Primary Data Sources</h2>
+      <ul>
+        <li>Experian — <em>State of the Automotive Finance Market</em> (average new-car monthly payment, financed amount, and loan term).</li>
+        <li>Federal Reserve Statistical Release G.19 — <em>Consumer Credit</em> (commercial bank 60–72 month new-car finance rates).</li>
+        <li>CARFAX &amp; Kelley Blue Book — New-vehicle Year-1 and 5-year depreciation benchmarks.</li>
+        <li>Edmunds — Negative equity and trade-in rollover analyses.</li>
+      </ul>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top:0;padding-top:0;border:0;">
+        <span>&copy; 2026 The Inked Dollar &middot; Educational content only, not personalized financial advice.</span>
+        <span><a href="../index.html">Home</a> &middot; <a href="../news.html">Money Pulse</a> &middot; <a href="../privacy.html">Privacy</a> &middot; <a href="../disclaimer.html">Disclaimer</a></span>
+      </div>
+    </div>
+  </footer>
+  <script src="../animals.js"></script>
+  <script src="../buck.js"></script>
+</body>
+</html>

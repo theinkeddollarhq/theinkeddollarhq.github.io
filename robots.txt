@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://theinkeddollarhq.github.io/sitemap.xml
