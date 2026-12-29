@@ -6,12 +6,14 @@
   <title>The Inked Dollar — Simple Money Math &amp; Free Money Animal Calculator</title>
   <link rel="icon" type="image/png" href="assets/avatar.png" />
   <meta name="description" content="Illustrated personal finance guides, plain-English economic news, and the free Money Animal Financial Health Calculator from The Inked Dollar." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,800;9..144,900&family=JetBrains+Mono:wght@700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+
   <link rel="stylesheet" href="styles.css" />
+<link rel="stylesheet" href="ink.css">
+<meta name="theme-color" content="#083e35">
+<meta property="og:image" content="https://theinkeddollarhq.github.io/assets/brand/share.jpg">
 </head>
-<body>
+<body class="home"><a class="jump" href="#content">Skip to content</a>
   <header class="site-header">
     <div class="container nav-bar">
       <a class="brand-link" href="index.html">
@@ -21,8 +23,8 @@
 
       <nav class="nav-links" aria-label="Main navigation">
         <a href="index.html" aria-current="page">Home</a>
-        <a href="#money-animal-app">Money Animal Quiz</a>
-        <a href="#meet-buck">Meet the Cast</a>
+        <a href="#money-animal-app">Money Quiz</a>
+        <a href="#meet-buck">Cast</a>
         <a href="articles/72-month-car-loan-trap.html">Guides</a>
         <a href="news.html">Money Pulse</a>
         <a href="about.html">About</a>
@@ -45,24 +47,49 @@
     </div>
   </header>
 
-  <main>
-    <!-- Hero -->
+  <main id="content">
     <section class="hero">
+<div class="container hero-frame">
+ <div class="opening">
+ <div class="kicker"><i></i> THE INKED DOLLAR <i></i></div>
+ <h1>Follow the <em>money.</em></h1>
+ <p class="hero-lead">What does that monthly payment really cost? Buck reads the fine print and shows you the math.</p>
+ <div class="hero-actions"><a href="articles/72-month-car-loan-trap.html" class="btn btn-primary">Explore the car loan guide <span aria-hidden="true">→</span></a><a class="btn btn-cream" href="#money-animal-app">Take the money quiz</a></div>
+ </div>
+ <div class="hero-art"><img class="hero-buck" width="940" height="940" fetchpriority="high" src="assets/brand/buck.webp" alt="Buck, a grinning dollar bill, holding his red fountain pen."/></div>
+</div>
+</section>
+<div class="billbar"><div class="container"><b>NOW SHOWING</b><a href="https://youtu.be/b9GGQqGpSGs" target="_blank" rel="noopener">The 72-Month Car Loan Trap <span aria-hidden="true">▶</span></a></div></div>
+<!-- Featured Episode 1 -->
+    <section class="section">
       <div class="container">
-        <div class="hero-frame">
+        <div class="section-head">
           <div>
-            <h1>Money Explained So Simply Anyone Can Beat the Traps</h1>
-            <p class="hero-lead">
-              Hand-inked stories, plain-English economic news, and zero-jargon calculators starring Buck. Check your friendly Money Animal rank in 30 seconds or dive into our latest episode.
-            </p>
-            <div class="hero-actions">
-              <a class="btn btn-primary" href="#money-animal-app">Find Your Money Animal</a>
-              <a class="btn btn-red" href="https://youtu.be/b9GGQqGpSGs" target="_blank" rel="noopener">Watch Episode 1 on YouTube</a>
+            <div class="overline">EPISODE 01 &nbsp; / &nbsp; BORROWING</div><h2>The 72-Month Car Loan Trap</h2>
+            <p class="section-sub">Meet Alex and Jordan—same $40,000 car model, two wildly different 6-year receipts.</p>
+          </div>
+          
+        </div>
+
+        <div class="video-split">
+          <div class="video-frame">
+            <div class="yt-facade" data-video-id="b9GGQqGpSGs" data-title="How a 72-Month Car Loan Quietly Drains Your Paycheck — The Inked Dollar">
+              <img class="yt-thumb" src="assets/brand/episode.jpg" alt="Episode 1 thumbnail: How a 72-Month Car Loan Quietly Drains Your Paycheck" />
+              <button type="button" class="yt-play-trigger" aria-label="Play Episode 1 on YouTube">
+                <span class="yt-play-circle">
+                  <svg width="34" height="34" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6,4 20,12 6,20"/></svg>
+                </span>
+                <span class="yt-play-caption">Play Episode 01 (10:07)</span>
+              </button>
             </div>
           </div>
-          <div class="hero-art">
-            <div class="speech-tag">No spreadsheets. Zero judgment!</div>
-            <img class="hero-buck" src="assets/mascot/celebrating.png" alt="Buck, the animated dollar mascot celebrating" />
+          <div class="ink-panel ink-panel-tint-gold">
+            <h3 style="font-family:var(--font-display);font-size:1.7rem;margin:0 0 12px;line-height:1.12;">A smaller payment can cost more</h3>
+            <p style="margin:0 0 16px;color:var(--sepia);font-weight:600;">
+              Compare two loan terms for the same car. See how a lower monthly payment changes the interest you pay over the full loan.</p>
+            <p style="margin:0 0 22px;font-weight:700;">
+              Change the price, down payment and interest rate to see your own comparison.</p>
+            <a class="btn btn-primary" href="articles/72-month-car-loan-trap.html">Compare 48 and 72 months →</a>
           </div>
         </div>
       </div>
@@ -73,10 +100,9 @@
       <div class="container">
         <div class="section-head">
           <div>
-            <h2>What&rsquo;s Your Money Animal?</h2>
+            <h2>What’s your money animal?</h2>
             <p class="section-sub">
-              Plug in rough monthly numbers to see where you stand across 6 friendly, respectful animal stages—plus 3 practical moves to level up next.
-            </p>
+              Enter a few monthly estimates for a six-stage snapshot of your budget and three practical next steps. Your numbers stay in this browser.</p>
           </div>
         </div>
 
@@ -191,54 +217,16 @@
       </div>
     </section>
 
-    <!-- Featured Episode 1 -->
-    <section class="section">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <h2>Latest Episode: The 72-Month Car Loan Trap</h2>
-            <p class="section-sub">Meet Alex and Jordan—same $40,000 car model, two wildly different 6-year receipts.</p>
-          </div>
-          <a class="btn btn-cream" href="articles/72-month-car-loan-trap.html">Read Full Guide + Car Calculator</a>
-        </div>
-
-        <div class="video-split">
-          <div class="video-frame">
-            <div class="yt-facade" data-video-id="b9GGQqGpSGs" data-title="How a 72-Month Car Loan Quietly Drains Your Paycheck — The Inked Dollar">
-              <img class="yt-thumb" src="assets/ep01_thumb.png" alt="Episode 1 thumbnail: How a 72-Month Car Loan Quietly Drains Your Paycheck" />
-              <button type="button" class="yt-play-trigger" aria-label="Play Episode 1 on YouTube">
-                <span class="yt-play-circle">
-                  <svg width="34" height="34" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6,4 20,12 6,20"/></svg>
-                </span>
-                <span class="yt-play-caption">Play Episode 01 (10:07)</span>
-              </button>
-            </div>
-          </div>
-          <div class="ink-panel ink-panel-tint-gold">
-            <h3 style="font-family:var(--font-display);font-size:1.7rem;margin:0 0 12px;line-height:1.12;">Why a $754 Payment Quietly Costs $54,290</h3>
-            <p style="margin:0 0 16px;color:var(--sepia);font-weight:600;">
-              When a dealership stretches a $43,610 loan (7.5% APR) from 4 years to 6 years, the monthly bill drops $300—while handing the bank $3,676 in extra interest and trapping zero-down buyers underwater for 3 straight years.
-            </p>
-            <p style="margin:0 0 22px;font-weight:700;">
-              Includes primary data from Experian, Federal Reserve G.19, CARFAX, Kelley Blue Book, and Edmunds—plus an interactive 48 vs. 72-month calculator inside the guide.
-            </p>
-            <a class="btn btn-primary" href="articles/72-month-car-loan-trap.html">Open Guide &amp; Car Calculator</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Meet the Cast: Buck + 5 Animated Cast Members (202 Total Emotions) -->
+    <!-- Meet the Cast: Buck + 5 Animated Cast Members (198 animated actions and 37 classic poses) -->
     <section class="section" id="meet-buck">
       <div class="container">
         <div class="section-head">
           <div>
-            <h2>Meet the Cast: Buck &amp; Friends</h2>
+            <h2>Buck &amp; friends</h2>
             <p class="section-sub">
-              Buck leads every story, joined by five hand-inked characters who bring interest rates, inflation, credit offers, smart saving, and compound growth to life. Switch tabs to explore all 202 poses, animated reactions, and original sound signatures.
-            </p>
+              Pick a character to see 33 animated reactions. Buck also has 37 classic illustrations. Play a sound when you want to hear the scene.</p>
           </div>
-          <button type="button" class="btn btn-primary" id="buck-random-btn">Surprise Emotion</button>
+          <button type="button" class="btn btn-primary" id="buck-random-btn">Surprise me</button>
         </div>
 
         <div class="cast-tabs" id="cast-tabs" role="tablist" aria-label="Choose a character from The Inked Dollar cast">
@@ -246,39 +234,39 @@
             <img class="cast-tab-avatar" src="assets/mascot/neutral.png" alt="" aria-hidden="true" />
             <span class="cast-tab-text">
               <span class="cast-tab-name">Buck</span>
-              <span class="cast-tab-role">Host · 37</span>
+              <span class="cast-tab-role">Host · 33 + 37</span>
             </span>
           </button>
           <button type="button" class="cast-tab" role="tab" aria-selected="false" aria-controls="cast-panel" data-actor="mr_interest" style="--actor-accent:#0F766E;">
-            <img class="cast-tab-avatar" src="assets/characters/mr_interest/modelo.svg" alt="" aria-hidden="true" loading="lazy" />
+            <img class="cast-tab-avatar" src="assets/characters/mr_interest/modelo.png" alt="" aria-hidden="true" loading="lazy" />
             <span class="cast-tab-text">
               <span class="cast-tab-name">Mr. Interest</span>
               <span class="cast-tab-role">Banker · 33</span>
             </span>
           </button>
           <button type="button" class="cast-tab" role="tab" aria-selected="false" aria-controls="cast-panel" data-actor="inflation" style="--actor-accent:#C82829;">
-            <img class="cast-tab-avatar" src="assets/characters/inflation/modelo.svg" alt="" aria-hidden="true" loading="lazy" />
+            <img class="cast-tab-avatar" src="assets/characters/inflation/modelo.png" alt="" aria-hidden="true" loading="lazy" />
             <span class="cast-tab-text">
               <span class="cast-tab-name">Inflation</span>
               <span class="cast-tab-role">Prices · 33</span>
             </span>
           </button>
           <button type="button" class="cast-tab" role="tab" aria-selected="false" aria-controls="cast-panel" data-actor="penny" style="--actor-accent:#B45309;">
-            <img class="cast-tab-avatar" src="assets/characters/penny/modelo.svg" alt="" aria-hidden="true" loading="lazy" />
+            <img class="cast-tab-avatar" src="assets/characters/penny/modelo.png" alt="" aria-hidden="true" loading="lazy" />
             <span class="cast-tab-text">
               <span class="cast-tab-name">Penny</span>
               <span class="cast-tab-role">Savings · 33</span>
             </span>
           </button>
           <button type="button" class="cast-tab" role="tab" aria-selected="false" aria-controls="cast-panel" data-actor="mr_credit" style="--actor-accent:#B87A00;">
-            <img class="cast-tab-avatar" src="assets/characters/mr_credit/modelo.svg" alt="" aria-hidden="true" loading="lazy" />
+            <img class="cast-tab-avatar" src="assets/characters/mr_credit/modelo.png" alt="" aria-hidden="true" loading="lazy" />
             <span class="cast-tab-text">
               <span class="cast-tab-name">Mr. Credit</span>
               <span class="cast-tab-role">Credit · 33</span>
             </span>
           </button>
           <button type="button" class="cast-tab" role="tab" aria-selected="false" aria-controls="cast-panel" data-actor="compound" style="--actor-accent:#15803D;">
-            <img class="cast-tab-avatar" src="assets/characters/compound/modelo.svg" alt="" aria-hidden="true" loading="lazy" />
+            <img class="cast-tab-avatar" src="assets/characters/compound/modelo.png" alt="" aria-hidden="true" loading="lazy" />
             <span class="cast-tab-text">
               <span class="cast-tab-name">Compound</span>
               <span class="cast-tab-role">Growth · 33</span>
@@ -304,7 +292,7 @@
                 <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
                 <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
               </svg>
-              <span id="buck-sound-label">Play Action Sound</span>
+              <span id="buck-sound-label">Play with sound</span>
             </button>
             <ul class="buck-bio-facts" id="buck-bio-facts">
               <li>Species: Vintage hand-inked $1 bill (1930s rubber-hose style)</li>
@@ -317,14 +305,14 @@
           <div>
             <div class="buck-controls">
               <div class="buck-filters" id="buck-filters" role="group" aria-label="Filter character emotions">
-                <button type="button" class="buck-filter is-active" data-cat="all">All (37)</button>
+                <button type="button" class="buck-filter is-active" data-cat="all">All (70)</button>
                 <button type="button" class="buck-filter" data-cat="emotions">Emotions</button>
                 <button type="button" class="buck-filter" data-cat="thinking">Thinking</button>
                 <button type="button" class="buck-filter" data-cat="money">Money States</button>
                 <button type="button" class="buck-filter" data-cat="lifestyle">Lifestyle</button>
                 <button type="button" class="buck-filter" data-cat="action">Action</button>
               </div>
-              <span class="buck-count" id="buck-count">37 of 37 emotions</span>
+              <span class="buck-count" id="buck-count">70 of 70 scenes</span>
             </div>
             <div class="buck-grid" id="buck-grid"></div>
           </div>
@@ -337,7 +325,7 @@
       <div class="container">
         <div class="section-head">
           <div>
-            <h2>Money Pulse: Economy News in Plain English</h2>
+            <h2>Money Pulse</h2>
             <p class="section-sub">Short, original takes explaining what official economic reports actually mean for your monthly budget.</p>
           </div>
           <a class="btn btn-cream" href="news.html">View All Money Pulse Notes</a>
@@ -413,3 +401,4 @@
   <script src="buck.js"></script>
 </body>
 </html>
+

@@ -470,7 +470,7 @@
     function recalc() {
       const price = Math.max(5000, Number(elPrice.value) || 40000);
       const down = clamp(Number(elDown.value) || 0, 0, price - 1000);
-      const apr = clamp(Number(elApr.value) || 7.5, 0, 29);
+      const apr = clamp(elApr.value === "" ? 7.5 : Number(elApr.value), 0, 29);
       const fees = Math.round(price * 0.09);
       const financed = Math.max(1000, price + fees - down);
       const r48 = amort(financed, apr, 48);
@@ -492,3 +492,4 @@
     initCarLoanCalc();
   });
 })();
+

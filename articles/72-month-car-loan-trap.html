@@ -6,12 +6,14 @@
   <title>How a 72-Month Car Loan Quietly Drains Your Paycheck — The Inked Dollar</title>
   <link rel="icon" type="image/png" href="../assets/avatar.png" />
   <meta name="description" content="Alex vs. Jordan: real U.S. auto loan numbers, 3-year underwater depreciation curves, the 20/4/10 car rule, and an interactive 48 vs. 72-month car loan calculator." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,800;9..144,900&family=JetBrains+Mono:wght@700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+
   <link rel="stylesheet" href="../styles.css" />
+<link rel="stylesheet" href="../ink.css">
+<meta name="theme-color" content="#083e35">
+<meta property="og:image" content="https://theinkeddollarhq.github.io/assets/brand/share.jpg">
 </head>
-<body>
+<body class="inside"><a class="jump" href="#content">Skip to content</a>
   <header class="site-header">
     <div class="container nav-bar">
       <a class="brand-link" href="../index.html">
@@ -20,8 +22,8 @@
       </a>
       <nav class="nav-links" aria-label="Main navigation">
         <a href="../index.html">Home</a>
-        <a href="../index.html#money-animal-app">Money Animal Quiz</a>
-        <a href="../index.html#meet-buck">Meet the Cast</a>
+        <a href="../index.html#money-animal-app">Money Quiz</a>
+        <a href="../index.html#meet-buck">Cast</a>
         <a href="72-month-car-loan-trap.html" aria-current="page">Guides</a>
         <a href="../news.html">Money Pulse</a>
         <a href="../about.html">About</a>
@@ -29,16 +31,16 @@
     </div>
   </header>
 
-  <main class="section">
+  <main id="content" class="section">
     <article class="container prose">
-      <h1>How a 72-Month Car Loan Quietly Drains Your Paycheck</h1>
+      <div class="chapter"><div><div class="overline">THE INKED DOLLAR</div><h1>How a 72-Month Car Loan Quietly Drains Your Paycheck</h1></div><img alt="" src="../assets/brand/detective.webp" width="160" height="160"></div>
       <p style="color:var(--sepia);font-weight:700;margin-bottom:24px;">
         Published December 28, 2026 &middot; Episode 01 Companion Guide &middot; By The Inked Dollar
       </p>
 
-      <div class="video-frame" style="margin-bottom:30px;">
+      <p><a class="btn btn-primary" href="#loan-tool">Try the car loan calculator ↓</a></p><div class="video-frame" style="margin-bottom:30px;">
         <div class="yt-facade" data-video-id="b9GGQqGpSGs" data-title="How a 72-Month Car Loan Quietly Drains Your Paycheck — The Inked Dollar">
-          <img class="yt-thumb" src="../assets/ep01_thumb.png" alt="Episode 1 thumbnail: How a 72-Month Car Loan Quietly Drains Your Paycheck" />
+          <img class="yt-thumb" src="../assets/brand/episode.jpg" alt="Episode 1 thumbnail: How a 72-Month Car Loan Quietly Drains Your Paycheck" />
           <button type="button" class="yt-play-trigger" aria-label="Play Episode 1 on YouTube">
             <span class="yt-play-circle">
               <svg width="34" height="34" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6,4 20,12 6,20"/></svg>
@@ -60,7 +62,7 @@
         Using real national benchmarks—an average financed amount of <strong>$43,610</strong> (Experian) and a <strong>7.5% APR</strong> sitting right inside Federal Reserve G.19 commercial bank 60–72 month new-car rate ranges—watch what happens when a finance desk stretches the loan clock on the exact same car:
       </p>
 
-      <table class="data-table">
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Loan comparison"><table class="data-table">
         <thead>
           <tr>
             <th>Loan Length</th>
@@ -75,14 +77,14 @@
           <tr><td><strong>72 Months (6 yrs)</strong></td><td class="num">$754</td><td class="num" style="color:var(--red);">$10,680</td><td class="num">$54,290</td></tr>
           <tr><td>84 Months (7 yrs)</td><td class="num">$669</td><td class="num" style="color:var(--red);">$12,578</td><td class="num">$56,188</td></tr>
         </tbody>
-      </table>
+      </table></div>
 
       <p>
         Stretching from 4 years to 6 years drops the monthly payment by $300—yet adds <strong>+$3,676 in pure extra bank interest</strong>. You did not get a faster engine or better seats; you simply paid thousands extra to rent the same car slower.
       </p>
 
       <!-- Interactive Mini Car Loan Calculator -->
-      <section class="ink-panel ink-panel-tint-gold" style="margin:34px 0;">
+      <section id="loan-tool" class="ink-panel ink-panel-tint-gold" style="margin:34px 0;">
         <h2 style="margin-top:0;">Try the 48 vs. 72-Month Car Loan Calculator</h2>
         <p style="margin:0 0 18px;color:var(--sepia);font-weight:600;">
           Test your own car price (assumes ~9% rolled-in tax/title/fees unless covered by your down payment).
@@ -170,3 +172,4 @@
   <script src="../buck.js"></script>
 </body>
 </html>
+
