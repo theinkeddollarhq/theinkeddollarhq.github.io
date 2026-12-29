@@ -754,12 +754,101 @@ a:hover { color: var(--red); }
   box-shadow: 4px 4px 0 var(--ink);
 }
 
-/* Meet Buck — Character Spotlight + 37-Emotion Picker */
+/* Meet the Cast — Character Tabs, Spotlight & Emotion Picker */
+.cast-tabs {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.cast-tab {
+  background: var(--cream);
+  color: var(--ink);
+  border: 3.5px solid var(--ink);
+  border-radius: 18px;
+  padding: 10px 12px;
+  min-height: 68px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-align: left;
+  cursor: pointer;
+  transition: transform 150ms ease-out, background-color 150ms ease-out, box-shadow 150ms ease-out;
+}
+
+.cast-tab:hover {
+  background: var(--gold-soft);
+  transform: translateY(-2px);
+  box-shadow: 4px 4px 0 var(--ink);
+}
+
+.cast-tab:focus-visible,
+.buck-filter:focus-visible,
+.buck-tile:focus-visible,
+.btn-sound:focus-visible {
+  outline: 3px solid var(--green);
+  outline-offset: 3px;
+}
+
+.cast-tab.is-active {
+  background: var(--gold);
+  box-shadow: 5px 5px 0 var(--ink);
+  transform: translateY(-2px);
+}
+
+.cast-tab-avatar {
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+  flex-shrink: 0;
+  background: #FFFDF7;
+  border: 2.5px solid var(--ink);
+  border-radius: 12px;
+  padding: 3px;
+}
+
+.cast-tab-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.cast-tab-name {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 900;
+  line-height: 1.1;
+  color: var(--ink);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.cast-tab-role {
+  font-family: var(--font-body);
+  font-size: 0.74rem;
+  font-weight: 800;
+  color: var(--sepia);
+  line-height: 1.2;
+  margin-top: 2px;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.cast-tab.is-active .cast-tab-role {
+  color: var(--ink);
+}
+
 .buck-stage-grid {
   display: grid;
   grid-template-columns: 0.92fr 1.28fr;
   gap: 28px;
   align-items: start;
+}
+
+.buck-stage-grid > * {
+  min-width: 0;
 }
 
 .buck-spotlight {
@@ -777,6 +866,7 @@ a:hover { color: var(--red); }
 }
 
 .buck-spot-frame {
+  position: relative;
   width: 100%;
   min-height: 270px;
   border-radius: 18px;
@@ -789,11 +879,58 @@ a:hover { color: var(--red); }
   margin-bottom: 18px;
 }
 
+.buck-live-badge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: var(--ink);
+  color: var(--gold);
+  border-radius: 999px;
+  padding: 4px 11px;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
 .buck-spot-frame img {
-  width: min(230px, 82%);
-  height: 230px;
+  width: min(244px, 86%);
+  height: 244px;
   object-fit: contain;
   filter: drop-shadow(8px 10px 0 rgba(28, 25, 23, 0.2));
+}
+
+.btn-sound {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 16px;
+  background: var(--ink);
+  color: #FFFDF7;
+  border: 3px solid var(--ink);
+  border-radius: 999px;
+  padding: 9px 18px;
+  font-family: var(--font-body);
+  font-size: 0.88rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: transform 150ms ease-out, background-color 150ms ease-out;
+}
+
+.btn-sound:hover {
+  background: var(--green);
+  transform: translateY(-1px);
+}
+
+.btn-sound.is-playing {
+  background: var(--green);
+}
+
+.btn-sound[hidden],
+.buck-live-badge[hidden] {
+  display: none;
 }
 
 .buck-spot-meta {
@@ -943,12 +1080,50 @@ a:hover { color: var(--red); }
   text-align: center;
 }
 
+.buck-tile.is-signature {
+  border-color: var(--ink);
+  background: #FFF7DF;
+}
+
+.buck-tile-sig {
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  background: var(--ink);
+  color: var(--gold);
+  border-radius: 999px;
+  padding: 2px 7px;
+}
+
+@media (max-width: 1080px) {
+  .cast-tabs {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
 @media (max-width: 920px) {
   .buck-stage-grid {
     grid-template-columns: 1fr;
   }
   .buck-spotlight {
     position: static;
+  }
+}
+
+@media (max-width: 600px) {
+  .cast-tabs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .cast-tab {
+    padding: 8px 10px;
+    min-height: 60px;
+  }
+  .cast-tab-avatar {
+    width: 36px;
+    height: 36px;
   }
 }
 

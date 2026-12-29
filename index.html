@@ -21,7 +21,7 @@
       <nav class="nav-links" aria-label="Main navigation">
         <a href="index.html" aria-current="page">Home</a>
         <a href="#money-animal-app">Money Animal Quiz</a>
-        <a href="#meet-buck">Meet Buck</a>
+        <a href="#meet-buck">Meet the Cast</a>
         <a href="articles/72-month-car-loan-trap.html">Guides</a>
         <a href="news.html">Money Pulse</a>
         <a href="about.html">About</a>
@@ -227,23 +227,69 @@
       </div>
     </section>
 
-    <!-- Meet Buck: Character Bio & All 37 Cuphead Emotions -->
+    <!-- Meet the Cast: Buck + 5 Animated Cast Members (202 Total Emotions) -->
     <section class="section" id="meet-buck">
       <div class="container">
         <div class="section-head">
           <div>
-            <h2>Meet Buck: The Living Dollar Behind Every Story</h2>
+            <h2>Meet the Cast: Buck &amp; Friends</h2>
             <p class="section-sub">
-              Buck is a hand-inked 1930s rubber-hose dollar bill who shrinks under inflation, sweats over hidden fees, puts on shades when his budget is sorted, and reacts to every money trap so you don&rsquo;t have to learn the hard way. Click any of Buck&rsquo;s 37 emotions below.
+              Buck leads every story, joined by five hand-inked characters who bring interest rates, inflation, credit offers, smart saving, and compound growth to life. Switch tabs to explore all 202 poses, animated reactions, and original sound signatures.
             </p>
           </div>
           <button type="button" class="btn btn-primary" id="buck-random-btn">Surprise Emotion</button>
         </div>
 
-        <div class="buck-stage-grid">
+        <div class="cast-tabs" id="cast-tabs" role="tablist" aria-label="Choose a character from The Inked Dollar cast">
+          <button type="button" class="cast-tab is-active" role="tab" aria-selected="true" aria-controls="cast-panel" data-actor="buck" style="--actor-accent:#127A46;">
+            <img class="cast-tab-avatar" src="assets/mascot/neutral.png" alt="" aria-hidden="true" />
+            <span class="cast-tab-text">
+              <span class="cast-tab-name">Buck</span>
+              <span class="cast-tab-role">Host · 37</span>
+            </span>
+          </button>
+          <button type="button" class="cast-tab" role="tab" aria-selected="false" aria-controls="cast-panel" data-actor="mr_interest" style="--actor-accent:#0F766E;">
+            <img class="cast-tab-avatar" src="assets/characters/mr_interest/modelo.svg" alt="" aria-hidden="true" loading="lazy" />
+            <span class="cast-tab-text">
+              <span class="cast-tab-name">Mr. Interest</span>
+              <span class="cast-tab-role">Banker · 33</span>
+            </span>
+          </button>
+          <button type="button" class="cast-tab" role="tab" aria-selected="false" aria-controls="cast-panel" data-actor="inflation" style="--actor-accent:#C82829;">
+            <img class="cast-tab-avatar" src="assets/characters/inflation/modelo.svg" alt="" aria-hidden="true" loading="lazy" />
+            <span class="cast-tab-text">
+              <span class="cast-tab-name">Inflation</span>
+              <span class="cast-tab-role">Prices · 33</span>
+            </span>
+          </button>
+          <button type="button" class="cast-tab" role="tab" aria-selected="false" aria-controls="cast-panel" data-actor="penny" style="--actor-accent:#B45309;">
+            <img class="cast-tab-avatar" src="assets/characters/penny/modelo.svg" alt="" aria-hidden="true" loading="lazy" />
+            <span class="cast-tab-text">
+              <span class="cast-tab-name">Penny</span>
+              <span class="cast-tab-role">Savings · 33</span>
+            </span>
+          </button>
+          <button type="button" class="cast-tab" role="tab" aria-selected="false" aria-controls="cast-panel" data-actor="mr_credit" style="--actor-accent:#B87A00;">
+            <img class="cast-tab-avatar" src="assets/characters/mr_credit/modelo.svg" alt="" aria-hidden="true" loading="lazy" />
+            <span class="cast-tab-text">
+              <span class="cast-tab-name">Mr. Credit</span>
+              <span class="cast-tab-role">Credit · 33</span>
+            </span>
+          </button>
+          <button type="button" class="cast-tab" role="tab" aria-selected="false" aria-controls="cast-panel" data-actor="compound" style="--actor-accent:#15803D;">
+            <img class="cast-tab-avatar" src="assets/characters/compound/modelo.svg" alt="" aria-hidden="true" loading="lazy" />
+            <span class="cast-tab-text">
+              <span class="cast-tab-name">Compound</span>
+              <span class="cast-tab-role">Growth · 33</span>
+            </span>
+          </button>
+        </div>
+
+        <div class="buck-stage-grid" id="cast-panel" role="tabpanel">
           <aside class="buck-spotlight" aria-live="polite">
             <div class="buck-spot-frame">
-              <img id="buck-spot-img" src="assets/mascot/cool_milkshake.png" alt="Buck mascot — Cool Milkshake" />
+              <span class="buck-live-badge" id="buck-live-badge" hidden>Animated</span>
+              <img id="buck-spot-img" src="assets/mascot/cool_milkshake.png" alt="Buck — Cool Milkshake" />
             </div>
             <div class="buck-spot-meta">
               <span class="buck-mood-pill" id="buck-spot-mood">Chill</span>
@@ -251,7 +297,15 @@
             </div>
             <h3 id="buck-spot-name">Cool Milkshake</h3>
             <p id="buck-spot-desc">Shades on, sipping a strawberry milkshake — enjoying life debt-free.</p>
-            <ul class="buck-bio-facts">
+            <button type="button" class="btn btn-sound" id="buck-sound-btn" hidden>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+                <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+              </svg>
+              <span id="buck-sound-label">Play Action Sound</span>
+            </button>
+            <ul class="buck-bio-facts" id="buck-bio-facts">
               <li>Species: Vintage hand-inked $1 bill (1930s rubber-hose style)</li>
               <li>Weaknesses: 72-month car loans, 29% APR cards, and quiet inflation</li>
               <li>Superpower: Translating official Fed &amp; consumer data into plain English</li>
@@ -261,7 +315,7 @@
 
           <div>
             <div class="buck-controls">
-              <div class="buck-filters" role="group" aria-label="Filter Buck emotions">
+              <div class="buck-filters" id="buck-filters" role="group" aria-label="Filter character emotions">
                 <button type="button" class="buck-filter is-active" data-cat="all">All (37)</button>
                 <button type="button" class="buck-filter" data-cat="emotions">Emotions</button>
                 <button type="button" class="buck-filter" data-cat="thinking">Thinking</button>
