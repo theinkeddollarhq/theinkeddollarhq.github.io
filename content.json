@@ -1,0 +1,315 @@
+{
+  "generated_at": "2026-12-30T15:53:50",
+  "episodes": [
+    {
+      "id": "2026-12-27_72_month_car_loan_trap",
+      "number": "EP. 01",
+      "category": "Borrowing",
+      "title": "How a 72-Month Car Loan Quietly Drains Your Paycheck",
+      "summary": "Meet Alex and Jordan — same $40,000 car, two wildly different 6-year receipts, plus the 20/4/10 rule.",
+      "youtube_id": "b9GGQqGpSGs",
+      "youtube_url": "https://youtu.be/b9GGQqGpSGs",
+      "publish_at": "2026-12-28T11:00:00-05:00",
+      "duration": "10:07",
+      "cover": "assets/library/episodes/2026-12-27_72_month_car_loan_trap.webp",
+      "guide_url": "articles/72-month-car-loan-trap.html",
+      "calc_url": "articles/72-month-car-loan-trap.html#loan-tool",
+      "calc_name": "48 vs. 72-Month Car Loan Calculator"
+    },
+    {
+      "id": "2027-01-02_credit_card_minimum_trap",
+      "number": "EP. 02",
+      "category": "Credit Cards",
+      "title": "Why Paying Your Credit Card Minimum Costs You Double",
+      "summary": "How clicking the friendly $143 minimum on a $5,000 holiday bill stretches debt to 2046 ($13,241 total).",
+      "youtube_id": "h4UjjWywUgg",
+      "youtube_url": "https://youtu.be/h4UjjWywUgg",
+      "publish_at": "2027-01-02T11:00:00-05:00",
+      "duration": "7:39",
+      "cover": "assets/library/episodes/2027-01-02_credit_card_minimum_trap.webp",
+      "guide_url": "articles/credit-card-minimum-trap.html",
+      "calc_url": "articles/credit-card-minimum-trap.html#card-tool",
+      "calc_name": "Minimum Payment vs. Fixed Payoff Calculator"
+    },
+    {
+      "id": "2027-01-06_one_percent_fee_trap",
+      "number": "EP. 03",
+      "category": "Investing",
+      "title": "What Happens If You Pay a 'Tiny' 1% Fee for 35 Years?",
+      "summary": "U.S. Dept. of Labor & SEC math showing why a 'tiny' 1% annual fee quietly wipes out 28%–30% of retirement.",
+      "youtube_id": "PZR3teJbTQ4",
+      "youtube_url": "https://youtu.be/PZR3teJbTQ4",
+      "publish_at": "2027-01-06T11:00:00-05:00",
+      "duration": "9:02",
+      "cover": "assets/library/episodes/2027-01-06_one_percent_fee_trap.webp",
+      "guide_url": "articles/one-percent-fee-trap.html",
+      "calc_url": "articles/one-percent-fee-trap.html#fee-tool",
+      "calc_name": "35-Year Investment Fee Drag Calculator"
+    },
+    {
+      "id": "2027-01-09_rent_vs_buy_real_math",
+      "number": "EP. 04",
+      "category": "Housing",
+      "title": "Renting vs. Buying a $410,000 House: The Real 30-Year Math",
+      "summary": "Alex buys a $410,000 house vs. Jordan rents & invests the gap — 30-year math, Month 1 87% interest, and forced savings.",
+      "youtube_id": "nYpYK_btZ4c",
+      "youtube_url": "https://youtu.be/nYpYK_btZ4c",
+      "publish_at": "2027-01-09T11:00:00-05:00",
+      "duration": "8:50",
+      "cover": "assets/library/episodes/2027-01-09_rent_vs_buy_real_math.webp",
+      "guide_url": "articles/rent-vs-buy-real-math.html",
+      "calc_url": "articles/rent-vs-buy-real-math.html#rent-tool",
+      "calc_name": "5% Rule & Price-to-Rent Calculator"
+    }
+  ],
+  "calculators": [
+    {
+      "id": "money-animal",
+      "tag": "Flagship Quiz",
+      "name": "Money Animal Financial Health Quiz",
+      "desc": "Score your savings rate, debt load, emergency cushion, and monthly margin in 60 seconds.",
+      "url": "#money-animal-app",
+      "accent": "green"
+    },
+    {
+      "id": "2026-12-27_72_month_car_loan_trap",
+      "tag": "EP. 01",
+      "name": "48 vs. 72-Month Car Loan Calculator",
+      "desc": "See how stretching a car loan adds thousands in hidden bank interest.",
+      "url": "articles/72-month-car-loan-trap.html#loan-tool",
+      "accent": "gold"
+    },
+    {
+      "id": "2027-01-02_credit_card_minimum_trap",
+      "tag": "EP. 02",
+      "name": "Minimum Payment vs. Fixed Payoff Calculator",
+      "desc": "Compare paying the shrinking minimum against the $0-extra fixed freeze trick.",
+      "url": "articles/credit-card-minimum-trap.html#card-tool",
+      "accent": "gold"
+    },
+    {
+      "id": "2027-01-06_one_percent_fee_trap",
+      "tag": "EP. 03",
+      "name": "35-Year Investment Fee Drag Calculator",
+      "desc": "Test how a 1.0%–1.5% annual fee reduces long-term compounding and monthly retirement income.",
+      "url": "articles/one-percent-fee-trap.html#fee-tool",
+      "accent": "gold"
+    },
+    {
+      "id": "2027-01-09_rent_vs_buy_real_math",
+      "tag": "EP. 04",
+      "name": "5% Rule & Price-to-Rent Calculator",
+      "desc": "Enter your city's home price and rent to calculate unrecoverable ownership costs in 10 seconds.",
+      "url": "articles/rent-vs-buy-real-math.html#rent-tool",
+      "accent": "gold"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "2027-01-09_fed_400_emergency_reel",
+      "title": "37% of Americans Can't Cover a  Emergency in Cash (Fed Report)",
+      "youtube_id": "Qxr1bbtG0Mo",
+      "youtube_url": "https://youtube.com/shorts/Qxr1bbtG0Mo",
+      "tiktok_url": "https://www.tiktok.com/@theinkeddollarhq/video/7724927430519016722",
+      "publish_at": "2027-01-09T13:00:00-05:00",
+      "duration": "0:54",
+      "thumb": "assets/library/shorts/2027-01-09_fed_400_emergency_reel.webp"
+    },
+    {
+      "id": "2027-01-08_age_25_vs_35_compound_reel",
+      "title": "Start Investing at 25 vs. 35: Why 10 Years Costs You ~,000!",
+      "youtube_id": "QwGYDGQSeE4",
+      "youtube_url": "https://youtube.com/shorts/QwGYDGQSeE4",
+      "tiktok_url": "https://www.tiktok.com/@theinkeddollarhq/video/7724927032047668487",
+      "publish_at": "2027-01-08T13:00:00-05:00",
+      "duration": "0:48",
+      "thumb": "assets/library/shorts/2027-01-08_age_25_vs_35_compound_reel.webp"
+    },
+    {
+      "id": "2027-01-07_400k_mortgage_910k_reel",
+      "title": "The ,000 Mortgage That Actually Costs You ,177!",
+      "youtube_id": "8KXCXsP8Hss",
+      "youtube_url": "https://youtube.com/shorts/8KXCXsP8Hss",
+      "tiktok_url": "https://www.tiktok.com/@theinkeddollarhq/video/7724926691667119367",
+      "publish_at": "2027-01-07T13:00:00-05:00",
+      "duration": "0:53",
+      "thumb": "assets/library/shorts/2027-01-07_400k_mortgage_910k_reel.webp"
+    },
+    {
+      "id": "2027-01-06_coffee_myth_big3_reel",
+      "title": "Skipping  Coffee Won't Make You Rich (The Big 3 Are 63.4%!)",
+      "youtube_id": "roSwEKbvsLI",
+      "youtube_url": "https://youtube.com/shorts/roSwEKbvsLI",
+      "tiktok_url": "https://www.tiktok.com/@theinkeddollarhq/video/7724926311453478162",
+      "publish_at": "2027-01-06T13:00:00-05:00",
+      "duration": "0:55",
+      "thumb": "assets/library/shorts/2027-01-06_coffee_myth_big3_reel.webp"
+    },
+    {
+      "id": "2027-01-05_credit_utilization_7pct_reel",
+      "title": "The 30% Credit Score Myth (What 800+ Scorers Actually Do!)",
+      "youtube_id": "_gjtDQks8J8",
+      "youtube_url": "https://youtube.com/shorts/_gjtDQks8J8",
+      "tiktok_url": "https://www.tiktok.com/@theinkeddollarhq/video/7724925985203965192",
+      "publish_at": "2027-01-05T13:00:00-05:00",
+      "duration": "0:50",
+      "thumb": "assets/library/shorts/2027-01-05_credit_utilization_7pct_reel.webp"
+    },
+    {
+      "id": "2027-01-04_tax_bracket_myth_reel",
+      "title": "Why a Raise Can NEVER Make You Take Home Less Money! (IRS Myth)",
+      "youtube_id": "fdlm2AO7J3s",
+      "youtube_url": "https://youtube.com/shorts/fdlm2AO7J3s",
+      "tiktok_url": "https://www.tiktok.com/@theinkeddollarhq/video/7724925461377060104",
+      "publish_at": "2027-01-04T13:00:00-05:00",
+      "duration": "0:53",
+      "thumb": "assets/library/shorts/2027-01-04_tax_bracket_myth_reel.webp"
+    },
+    {
+      "id": "2027-01-03_deferred_interest_trap_reel",
+      "title": "The 2-Word Trap in 'No Interest for 12 Months' Store Cards!",
+      "youtube_id": "6XZePtLRynE",
+      "youtube_url": "https://youtube.com/shorts/6XZePtLRynE",
+      "tiktok_url": "https://www.tiktok.com/@theinkeddollarhq/video/7724903492451618056",
+      "publish_at": "2027-01-03T19:00:00-05:00",
+      "duration": "0:53",
+      "thumb": "assets/library/shorts/2027-01-03_deferred_interest_trap_reel.webp"
+    },
+    {
+      "id": "2027-01-02_401k_free_money_reel",
+      "title": "25% of Workers Leave $1,336 of Free Paycheck Money Behind!",
+      "youtube_id": "mPuW7xDyq20",
+      "youtube_url": "https://youtube.com/shorts/mPuW7xDyq20",
+      "tiktok_url": "https://www.tiktok.com/@theinkeddollarhq/video/7724903273177697544",
+      "publish_at": "2027-01-02T19:00:00-05:00",
+      "duration": "0:52",
+      "thumb": "assets/library/shorts/2027-01-02_401k_free_money_reel.webp"
+    },
+    {
+      "id": "2027-01-01_no_buy_year_backfire_reel",
+      "title": "Stop Doing a 'No-Buy Year' in 2027 (Why Most Quit by Day 14!)",
+      "youtube_id": "xU4TPa_7zow",
+      "youtube_url": "https://youtube.com/shorts/xU4TPa_7zow",
+      "tiktok_url": "https://www.tiktok.com/@theinkeddollarhq/video/7724903108874341650",
+      "publish_at": "2027-01-01T19:00:00-05:00",
+      "duration": "0:50",
+      "thumb": "assets/library/shorts/2027-01-01_no_buy_year_backfire_reel.webp"
+    },
+    {
+      "id": "2026-12-31_car_insurance_50pct_reel",
+      "title": "Why Your Car Insurance Jumped 50% (Even With Zero Accidents!)",
+      "youtube_id": "s2auegnAPn0",
+      "youtube_url": "https://youtube.com/shorts/s2auegnAPn0",
+      "tiktok_url": "https://www.tiktok.com/@theinkeddollarhq/video/7724902907853786386",
+      "publish_at": "2026-12-31T19:00:00-05:00",
+      "duration": "1:02",
+      "thumb": "assets/library/shorts/2026-12-31_car_insurance_50pct_reel.webp"
+    },
+    {
+      "id": "2026-12-30_subscription_blind_spot_reel",
+      "title": "You Think You Spend $86/Mo on Subscriptions. It's Actually $219!",
+      "youtube_id": "iLn2t7s9_x0",
+      "youtube_url": "https://youtube.com/shorts/iLn2t7s9_x0",
+      "tiktok_url": "https://www.tiktok.com/@theinkeddollarhq/video/7724902555997818130",
+      "publish_at": "2026-12-30T19:00:00-05:00",
+      "duration": "1:00",
+      "thumb": "assets/library/shorts/2026-12-30_subscription_blind_spot_reel.webp"
+    }
+  ],
+  "carousels": [
+    {
+      "id": "2027-01-08_medical_bill_steps_carousel",
+      "title": "4 Steps When a Surprise Medical Bill Hits Your Mailbox",
+      "summary": "Bookmark this 7-slide checklist before you ever pay a surprise hospital bill on a credit card!",
+      "publish_at": "2027-01-08T17:30:00-05:00",
+      "slide_count": 7,
+      "cover": "assets/library/carousels/2027-01-08_medical_bill_steps_carousel/slide_01.webp",
+      "slides": [
+        "assets/library/carousels/2027-01-08_medical_bill_steps_carousel/slide_01.webp",
+        "assets/library/carousels/2027-01-08_medical_bill_steps_carousel/slide_02.webp",
+        "assets/library/carousels/2027-01-08_medical_bill_steps_carousel/slide_03.webp",
+        "assets/library/carousels/2027-01-08_medical_bill_steps_carousel/slide_04.webp",
+        "assets/library/carousels/2027-01-08_medical_bill_steps_carousel/slide_05.webp",
+        "assets/library/carousels/2027-01-08_medical_bill_steps_carousel/slide_06.webp",
+        "assets/library/carousels/2027-01-08_medical_bill_steps_carousel/slide_07.webp"
+      ]
+    },
+    {
+      "id": "2027-01-05_tax_brackets_guide_carousel",
+      "title": "How Tax Brackets Actually Work (2027 Paycheck Guide)",
+      "summary": "Save this 7-slide visual guide before tax season hits!",
+      "publish_at": "2027-01-05T17:30:00-05:00",
+      "slide_count": 7,
+      "cover": "assets/library/carousels/2027-01-05_tax_brackets_guide_carousel/slide_01.webp",
+      "slides": [
+        "assets/library/carousels/2027-01-05_tax_brackets_guide_carousel/slide_01.webp",
+        "assets/library/carousels/2027-01-05_tax_brackets_guide_carousel/slide_02.webp",
+        "assets/library/carousels/2027-01-05_tax_brackets_guide_carousel/slide_03.webp",
+        "assets/library/carousels/2027-01-05_tax_brackets_guide_carousel/slide_04.webp",
+        "assets/library/carousels/2027-01-05_tax_brackets_guide_carousel/slide_05.webp",
+        "assets/library/carousels/2027-01-05_tax_brackets_guide_carousel/slide_06.webp",
+        "assets/library/carousels/2027-01-05_tax_brackets_guide_carousel/slide_07.webp"
+      ]
+    },
+    {
+      "id": "2027-01-03_money_reset_2027_carousel",
+      "title": "The 2027 Money Reset Cheat Sheet (5 Simple Rules)",
+      "summary": "Save this 7-slide cheat sheet before February hits.",
+      "publish_at": "2027-01-03T17:30:00-05:00",
+      "slide_count": 7,
+      "cover": "assets/library/carousels/2027-01-03_money_reset_2027_carousel/slide_01.webp",
+      "slides": [
+        "assets/library/carousels/2027-01-03_money_reset_2027_carousel/slide_01.webp",
+        "assets/library/carousels/2027-01-03_money_reset_2027_carousel/slide_02.webp",
+        "assets/library/carousels/2027-01-03_money_reset_2027_carousel/slide_03.webp",
+        "assets/library/carousels/2027-01-03_money_reset_2027_carousel/slide_04.webp",
+        "assets/library/carousels/2027-01-03_money_reset_2027_carousel/slide_05.webp",
+        "assets/library/carousels/2027-01-03_money_reset_2027_carousel/slide_06.webp",
+        "assets/library/carousels/2027-01-03_money_reset_2027_carousel/slide_07.webp"
+      ]
+    },
+    {
+      "id": "2026-12-30_stealth_price_hikes_carousel",
+      "title": "5 Sneaky Ways Prices Rise Without Changing the Price Tag",
+      "summary": "Ever feel like your receipt keeps growing even when the shelf price didn't budge?",
+      "publish_at": "2026-12-30T17:30:00-05:00",
+      "slide_count": 7,
+      "cover": "assets/library/carousels/2026-12-30_stealth_price_hikes_carousel/slide_01.webp",
+      "slides": [
+        "assets/library/carousels/2026-12-30_stealth_price_hikes_carousel/slide_01.webp",
+        "assets/library/carousels/2026-12-30_stealth_price_hikes_carousel/slide_02.webp",
+        "assets/library/carousels/2026-12-30_stealth_price_hikes_carousel/slide_03.webp",
+        "assets/library/carousels/2026-12-30_stealth_price_hikes_carousel/slide_04.webp",
+        "assets/library/carousels/2026-12-30_stealth_price_hikes_carousel/slide_05.webp",
+        "assets/library/carousels/2026-12-30_stealth_price_hikes_carousel/slide_06.webp",
+        "assets/library/carousels/2026-12-30_stealth_price_hikes_carousel/slide_07.webp"
+      ]
+    }
+  ],
+  "infographics": [
+    {
+      "id": "2027-01-09_credit_30_vs_7_infographic",
+      "title": "30% RULE VS. 800+ CLUB",
+      "summary": "Good Credit vs. 800+ Credit — one number separates them.",
+      "caption": "Good Credit vs. 800+ Credit — one number separates them.\n\nEveryone quotes the '30% utilization rule,' yet Experian data shows people with Exceptional FICO scores (800–850) average just 7.1% credit utilization.\n\nTip: Pay down your balance BEFORE your statement closing date so single-digit usage gets reported.\n\nEducational content only. Not personalized financial advice.\n#creditscore #fico #experian #creditcards #personalfinance #theinkeddollar",
+      "publish_at": "2027-01-09T09:30:00-05:00",
+      "image": "assets/library/infographics/2027-01-09_credit_30_vs_7_infographic.webp"
+    },
+    {
+      "id": "2027-01-07_roth_ira_2027_infographic",
+      "title": "2027 ROTH IRA MATH",
+      "summary": "2027 Roth IRA Cheat Sheet — save this for your January money reset!",
+      "caption": "2027 Roth IRA Cheat Sheet — save this for your January money reset!\n\nThe IRS contribution limit for 2026 & 2027 is $7,500/yr ($625/month) under age 50, or $8,600/yr if you're 50 or older (combined across Traditional & Roth IRAs, subject to earned income & IRS income rules).\n\nStarting early lets Compound do the heavy lifting.\n\nEducational content only. Not personalized investment or tax advice.\n#rothira #2027investing #compoundinterest #irs #personalfinance #theinkeddollar",
+      "publish_at": "2027-01-07T09:30:00-05:00",
+      "image": "assets/library/infographics/2027-01-07_roth_ira_2027_infographic.webp"
+    },
+    {
+      "id": "2027-01-06_big_3_budget_infographic",
+      "title": "THE BIG 3 BUDGET",
+      "summary": "Save this 1-page cheat card!",
+      "caption": "Save this 1-page cheat card!\n\nAccording to the BLS 2025 Consumer Expenditure Survey (average U.S. household spend: $81,905/yr), just THREE categories make up 63.4% of total spending:\n• Housing: 33.9% ($27,790)\n• Transportation: 16.5% ($13,492)\n• Food: 13.0% ($10,633)\n\nOptimize the Big 3 first before stressing over $5 coffees.\n\nEducational content only. Not personalized financial advice.\n#budgeting #bls #personalfinance #moneymath #theinkeddollar",
+      "publish_at": "2027-01-06T09:30:00-05:00",
+      "image": "assets/library/infographics/2027-01-06_big_3_budget_infographic.webp"
+    }
+  ]
+}

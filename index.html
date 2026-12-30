@@ -23,11 +23,11 @@
 
       <nav class="nav-links" aria-label="Main navigation">
         <a href="index.html" aria-current="page">Home</a>
-        <a href="#money-animal-app">Money Quiz</a>
+        <a href="#episodes">Episodes</a>
+        <a href="#calculators">Calculators</a>
+        <a href="#library">Library</a>
         <a href="#meet-buck">Cast</a>
-        <a href="articles/72-month-car-loan-trap.html">Guides</a>
         <a href="news.html">Money Pulse</a>
-        <a href="about.html">About</a>
       </nav>
 
       <div class="social-row" aria-label="Social channels">
@@ -54,44 +54,46 @@
  <div class="kicker"><i></i> THE INKED DOLLAR <i></i></div>
  <h1>Follow the <em>money.</em></h1>
  <p class="hero-lead">What does that monthly payment really cost? Buck reads the fine print and shows you the math.</p>
- <div class="hero-actions"><a href="articles/72-month-car-loan-trap.html" class="btn btn-primary">Explore the car loan guide <span aria-hidden="true">→</span></a><a class="btn btn-cream" href="#money-animal-app">Take the money quiz</a></div>
+ <div class="hero-actions"><a href="#episodes" class="btn btn-primary">Explore episodes &amp; guides <span aria-hidden="true">→</span></a><a class="btn btn-cream" href="#calculators">Free calculators</a></div>
  </div>
  <div class="hero-art"><img class="hero-buck" width="940" height="940" fetchpriority="high" src="assets/brand/buck.webp" alt="Buck, a grinning dollar bill, holding his red fountain pen."/></div>
 </div>
 </section>
-<div class="billbar"><div class="container"><b>NOW SHOWING</b><a href="https://youtu.be/b9GGQqGpSGs" target="_blank" rel="noopener">The 72-Month Car Loan Trap <span aria-hidden="true">▶</span></a></div></div>
-<!-- Featured Episode 1 -->
-    <section class="section">
+<div class="billbar"><div class="container"><b>NOW SHOWING</b><a id="billbar-link" href="https://youtu.be/b9GGQqGpSGs" target="_blank" rel="noopener">The 72-Month Car Loan Trap <span aria-hidden="true">▶</span></a></div></div>
+<!-- Carousel 1: Long-Form Episodes & Companion Guides -->
+    <section class="section" id="episodes">
+      <div class="container">
+        <div class="section-head rail-head">
+          <div>
+            <h2>Episodes &amp; Written Guides</h2>
+            <p class="section-sub">Deep-dive illustrated breakdowns with verified public data and a matching interactive calculator for every episode.</p>
+          </div>
+          <div class="rail-nav" aria-label="Scroll episodes">
+            <button type="button" class="rail-arrow" id="ep-prev" aria-label="Previous episodes" disabled>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <button type="button" class="rail-arrow" id="ep-next" aria-label="Next episodes">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="media-rail ep-rail" id="episodes-rail" aria-live="polite">
+          <p class="rail-fallback">Loading episodes&hellip;</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Calculators Index -->
+    <section class="section calc-band" id="calculators">
       <div class="container">
         <div class="section-head">
           <div>
-            <div class="overline">EPISODE 01 &nbsp; / &nbsp; BORROWING</div><h2>The 72-Month Car Loan Trap</h2>
-            <p class="section-sub">Meet Alex and Jordan—same $40,000 car model, two wildly different 6-year receipts.</p>
-          </div>
-          
-        </div>
-
-        <div class="video-split">
-          <div class="video-frame">
-            <div class="yt-facade" data-video-id="b9GGQqGpSGs" data-title="How a 72-Month Car Loan Quietly Drains Your Paycheck — The Inked Dollar">
-              <img class="yt-thumb" src="assets/brand/episode.jpg" alt="Episode 1 thumbnail: How a 72-Month Car Loan Quietly Drains Your Paycheck" />
-              <button type="button" class="yt-play-trigger" aria-label="Play Episode 1 on YouTube">
-                <span class="yt-play-circle">
-                  <svg width="34" height="34" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6,4 20,12 6,20"/></svg>
-                </span>
-                <span class="yt-play-caption">Play Episode 01 (10:07)</span>
-              </button>
-            </div>
-          </div>
-          <div class="ink-panel ink-panel-tint-gold">
-            <h3 style="font-family:var(--font-display);font-size:1.7rem;margin:0 0 12px;line-height:1.12;">A smaller payment can cost more</h3>
-            <p style="margin:0 0 16px;color:var(--sepia);font-weight:600;">
-              Compare two loan terms for the same car. See how a lower monthly payment changes the interest you pay over the full loan.</p>
-            <p style="margin:0 0 22px;font-weight:700;">
-              Change the price, down payment and interest rate to see your own comparison.</p>
-            <a class="btn btn-primary" href="articles/72-month-car-loan-trap.html">Compare 48 and 72 months →</a>
+            <h2>Free Money Calculators</h2>
+            <p class="section-sub">Test your own numbers privately in your browser — zero sign-up, zero tracking, plain-English math.</p>
           </div>
         </div>
+        <div class="calc-index" id="calculators-list"></div>
       </div>
     </section>
 
@@ -213,6 +215,42 @@
           <div class="tier-chip" data-animal="beaver">Beaver<span>65-79 pts</span></div>
           <div class="tier-chip" data-animal="owl">Wise Owl<span>80-91 pts</span></div>
           <div class="tier-chip" data-animal="eagle">Golden Eagle<span>92-100 pts</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Carousel 2: Unified Quick Visual Library (Shorts, 7-Slide Carousels, Infographics) -->
+    <section class="section" id="library">
+      <div class="container">
+        <div class="section-head rail-head">
+          <div>
+            <h2>Quick Visual Library</h2>
+            <p class="section-sub">60-second Shorts, swipeable 7-slide illustrated guides, and 1-page cheat sheets — browse right here.</p>
+          </div>
+          <div class="rail-nav" aria-label="Scroll library">
+            <button type="button" class="rail-arrow" id="lib-prev" aria-label="Previous items" disabled>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <button type="button" class="rail-arrow" id="lib-next" aria-label="Next items">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="lib-tabs" id="library-tabs" role="tablist" aria-label="Filter visual library">
+          <button type="button" class="lib-tab is-active" role="tab" aria-selected="true" data-tab="shorts">
+            Shorts &amp; Reels <span class="lib-tab-count" id="tab-count-shorts">0</span>
+          </button>
+          <button type="button" class="lib-tab" role="tab" aria-selected="false" data-tab="carousels">
+            Carousels <span class="lib-tab-count" id="tab-count-carousels">0</span>
+          </button>
+          <button type="button" class="lib-tab" role="tab" aria-selected="false" data-tab="infographics">
+            Infographics <span class="lib-tab-count" id="tab-count-infographics">0</span>
+          </button>
+        </div>
+
+        <div class="media-rail lib-rail" id="library-rail" role="tabpanel" aria-live="polite">
+          <p class="rail-fallback">Loading library&hellip;</p>
         </div>
       </div>
     </section>
@@ -391,10 +429,11 @@
         <div>
           <h3>Explore</h3>
           <ul>
-            <li><a href="index.html#money-animal-app">Money Animal Calculator</a></li>
-            <li><a href="articles/72-month-car-loan-trap.html">72-Month Car Loan Guide</a></li>
-            <li><a href="articles/one-percent-fee-trap.html">The 1% Fee Trap Guide</a></li>
-            <li><a href="articles/rent-vs-buy-real-math.html">Rent vs. Buy 30-Year Guide</a></li>
+            <li><a href="index.html#calculators">All 5 Free Calculators</a></li>
+            <li><a href="articles/72-month-car-loan-trap.html">Ep 01 · Car Loan Guide</a></li>
+            <li><a href="articles/credit-card-minimum-trap.html">Ep 02 · Credit Card Guide</a></li>
+            <li><a href="articles/one-percent-fee-trap.html">Ep 03 · 1% Fee Trap Guide</a></li>
+            <li><a href="articles/rent-vs-buy-real-math.html">Ep 04 · Rent vs. Buy Guide</a></li>
             <li><a href="news.html">Money Pulse News</a></li>
             <li><a href="about.html">About &amp; Editorial Standards</a></li>
           </ul>
@@ -417,8 +456,35 @@
     </div>
   </footer>
 
+  <!-- Accessible Lightbox Modal for 7-Slide Carousels & Infographics -->
+  <div class="ink-lightbox" id="ink-lightbox" role="dialog" aria-modal="true" aria-labelledby="lb-title" hidden>
+    <div class="lb-dialog">
+      <div class="lb-header">
+        <div>
+          <span class="lb-meta" id="lb-meta">Slide 1 of 7</span>
+          <h3 id="lb-title"></h3>
+        </div>
+        <button type="button" class="lb-close" id="lb-close" aria-label="Close viewer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="lb-stage">
+        <button type="button" class="lb-nav lb-prev" id="lb-prev" aria-label="Previous slide">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+        </button>
+        <img id="lb-img" src="" alt="" />
+        <button type="button" class="lb-nav lb-next" id="lb-next" aria-label="Next slide">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+        </button>
+      </div>
+      <div class="lb-dots" id="lb-dots" aria-label="Slide navigation"></div>
+      <p class="lb-caption" id="lb-caption"></p>
+    </div>
+  </div>
+
   <script src="animals.js"></script>
   <script src="buck.js"></script>
+  <script src="library.js"></script>
 </body>
 </html>
 

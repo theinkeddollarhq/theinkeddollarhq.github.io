@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Why Paying Your Credit Card Minimum Costs You Double — The Inked Dollar</title>
+  <link rel="icon" type="image/png" href="../assets/avatar.png" />
+  <meta name="description" content="NY Fed &amp; CFPB credit card math: how clicking the $143 minimum on a $5,000 holiday balance turns into $13,241 over 19 years — plus an interactive Minimum vs. Fixed Payment Calculator." />
+  <link rel="stylesheet" href="../styles.css" />
+  <link rel="stylesheet" href="../ink.css">
+  <meta name="theme-color" content="#083e35">
+  <meta property="og:image" content="https://theinkeddollarhq.github.io/assets/brand/ep02-credit-card-trap.jpg">
+</head>
+<body class="inside"><a class="jump" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand-link" href="../index.html">
+        <img src="../assets/avatar.png" alt="Buck mascot of The Inked Dollar" />
+        <span class="brand-name">The Inked Dollar</span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="../index.html">Home</a>
+        <a href="../index.html#calculators">Calculators</a>
+        <a href="../index.html#library">Library</a>
+        <a href="../index.html#meet-buck">Cast</a>
+        <a href="../news.html">Money Pulse</a>
+        <a href="../about.html">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content" class="section">
+    <article class="container prose">
+      <div class="chapter">
+        <div>
+          <div class="overline">EPISODE 02 &nbsp; / &nbsp; CREDIT CARDS</div>
+          <h1>Why Paying Your Credit Card Minimum Costs You Double</h1>
+        </div>
+        <img alt="" src="../assets/brand/detective.webp" width="160" height="160">
+      </div>
+      <p style="color:var(--sepia);font-weight:700;margin-bottom:24px;">
+        Premieres January 2, 2027 &middot; Episode 02 Companion Guide &middot; By The Inked Dollar
+      </p>
+
+      <p><a class="btn btn-primary" href="#card-tool">Try the Minimum Payment Calculator ↓</a></p>
+      <div class="video-frame" style="margin-bottom:30px;">
+        <div class="yt-facade" data-video-id="h4UjjWywUgg" data-title="Why Paying Your Credit Card Minimum Costs You Double — The Inked Dollar">
+          <img class="yt-thumb" src="../assets/brand/ep02-credit-card-trap.jpg" alt="Episode 2 cover: The Credit Card Minimum Payment Trap" />
+          <button type="button" class="yt-play-trigger" aria-label="Play Episode 2 on YouTube">
+            <span class="yt-play-circle">
+              <svg width="34" height="34" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6,4 20,12 6,20"/></svg>
+            </span>
+            <span class="yt-play-caption">Play Episode 02</span>
+          </button>
+        </div>
+      </div>
+
+      <p>
+        Meet Maya. After the holidays, she opens a <strong>$5,000</strong> credit card bill and spots a friendly button at the bottom: <strong>Minimum Payment Due: $143.17</strong>. Clicking that button feels like breathing room—yet at the Federal Reserve&rsquo;s <strong>22.36% average APR</strong> on accounts assessed interest, that single habit stretches her $5,000 balance to <strong>2046</strong> (19 years and 3 months) and turns it into <strong>$13,241</strong>.
+      </p>
+
+      <h2>1. Where Maya&rsquo;s First $143.17 Actually Goes</h2>
+      <p>
+        Most major U.S. issuers calculate your minimum payment as <strong>1% of the balance + that month&rsquo;s interest</strong> (with a ~$25 floor). On Month 1 at 22.36% APR, <strong>$93.17 (65%)</strong> evaporates immediately into bank interest—leaving just <strong>$50.00</strong> to shrink the $5,000 balance. Worse, as the balance slowly inches down, the required minimum shrinks too, keeping you on a 19-year interest treadmill.
+      </p>
+
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Credit card payoff comparison"><table class="data-table">
+        <thead>
+          <tr>
+            <th>Payoff Strategy ($5,000 @ 22.36% APR)</th>
+            <th>Monthly Payment</th>
+            <th>Time to $0</th>
+            <th>Total Interest</th>
+            <th>Total Paid</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Shrinking Minimum Only</td><td class="num">$143 → $25</td><td class="num" style="color:var(--red);">19.3 yrs</td><td class="num" style="color:var(--red);">$8,241</td><td class="num" style="color:var(--red);"><strong>$13,241</strong></td></tr>
+          <tr><td>$0-Extra Freeze Trick (Fix Month 1)</td><td class="num">$143 fixed</td><td class="num">4.8 yrs</td><td class="num">$3,158</td><td class="num">$8,158</td></tr>
+          <tr><td>Fixed $200/Month (+$57/mo)</td><td class="num">$200 fixed</td><td class="num" style="color:var(--green);">2.8 yrs</td><td class="num" style="color:var(--green);">$1,793</td><td class="num" style="color:var(--green);"><strong>$6,793</strong></td></tr>
+        </tbody>
+      </table></div>
+
+      <!-- Interactive Credit Card Minimum vs Fixed Payoff Calculator -->
+      <section id="card-tool" class="ink-panel ink-panel-tint-gold" style="margin:34px 0;">
+        <h2 style="margin-top:0;">Minimum Payment vs. Fixed Payoff Calculator</h2>
+        <p style="margin:0 0 18px;color:var(--sepia);font-weight:600;">
+          Compare paying a shrinking 1% + interest minimum against freezing your Month 1 payment (or adding an extra fixed amount).
+        </p>
+        <div class="field-grid">
+          <div class="field">
+            <label for="cc-bal">Card Balance ($)</label>
+            <input class="input-ink" id="cc-bal" type="number" min="200" step="250" value="5000" />
+          </div>
+          <div class="field">
+            <label for="cc-apr">Card APR (%)</label>
+            <input class="input-ink" id="cc-apr" type="number" min="5" max="36" step="0.1" value="22.36" />
+          </div>
+          <div class="field field-full">
+            <label for="cc-fixed">Your Fixed Monthly Payment ($)</label>
+            <input class="input-ink" id="cc-fixed" type="number" min="30" step="10" value="200" />
+          </div>
+        </div>
+        <div class="gauges" style="margin-top:20px;margin-bottom:0;">
+          <div class="gauge-item">
+            <div class="gauge-head"><span>Minimum Only (Time &amp; Interest)</span></div>
+            <div id="cc-out-min" style="font-family:var(--font-mono);font-weight:800;font-size:1.05rem;color:var(--red);">—</div>
+          </div>
+          <div class="gauge-item">
+            <div class="gauge-head"><span>Your Fixed Payment</span></div>
+            <div id="cc-out-fix" style="font-family:var(--font-mono);font-weight:800;font-size:1.05rem;color:var(--green);">—</div>
+          </div>
+          <div class="gauge-item" style="grid-column:1 / -1;">
+            <div class="gauge-head"><span>Interest &amp; Time Saved</span></div>
+            <div id="cc-out-save" style="font-family:var(--font-mono);font-weight:800;font-size:1.2rem;color:var(--green);">—</div>
+          </div>
+        </div>
+      </section>
+
+      <h2>2. Two Hidden Rules: Grace Period &amp; Trailing Interest</h2>
+      <ul>
+        <li><strong>The 21-Day Grace Period Trap:</strong> Pay your statement balance in full and you owe $0 interest on new purchases. Leave even <strong>$1</strong> unpaid and most issuers suspend your grace period, charging daily interest on new swipes starting Day 1.</li>
+        <li><strong>Check the CARD Act Page-1 Box:</strong> Federal law requires every U.S. credit card statement to show a side-by-side table comparing minimum-only payoff time against paying the card off in 3 years.</li>
+      </ul>
+
+      <div class="ink-panel ink-panel-tint-green" style="margin-top:34px;">
+        <h2 style="margin-top:0;">Next Guide: The 1% Investment Fee Trap</h2>
+        <p style="margin:0 0 18px;font-weight:600;">
+          Once high-APR debt is cleared, see how a 1% annual fee in a 401(k) or mutual fund quietly cuts retirement balances by 28%.
+        </p>
+        <a class="btn btn-primary" href="one-percent-fee-trap.html">Read the 1% Fee Guide →</a>
+      </div>
+
+      <h2>Primary Data Sources</h2>
+      <ul>
+        <li>Federal Reserve Bank of New York — <em>Household Debt and Credit Report</em> ($1.29T U.S. credit card balances).</li>
+        <li>Board of Governors of the Federal Reserve System — <em>G.19 Consumer Credit</em> (~22.36% average APR on accounts assessed interest).</li>
+        <li>Consumer Financial Protection Bureau (CFPB) — <em>Regulation Z / CARD Act</em> (grace periods, trailing interest, and Page-1 Minimum Payment Warning box).</li>
+      </ul>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top:0;padding-top:0;border:0;">
+        <span>&copy; 2027 The Inked Dollar &middot; Educational content only, not personalized financial advice.</span>
+        <span><a href="../index.html">Home</a> &middot; <a href="one-percent-fee-trap.html">1% Fee Guide</a> &middot; <a href="rent-vs-buy-real-math.html">Rent vs. Buy</a> &middot; <a href="../disclaimer.html">Disclaimer</a></span>
+      </div>
+    </div>
+  </footer>
+  <script src="../animals.js"></script>
+  <script src="../buck.js"></script>
+  <script>
+    (function () {
+      function simMin(bal, apr) {
+        var b = bal, r = apr / 100 / 12, m = 0, ti = 0;
+        while (b > 0.01 && m < 600) {
+          var intr = b * r;
+          var pmt = Math.max(25, b * 0.01 + intr);
+          if (pmt > b + intr) pmt = b + intr;
+          ti += intr;
+          b = b + intr - pmt;
+          m++;
+        }
+        return { months: m, interest: ti };
+      }
+      function simFixed(bal, apr, pmt) {
+        var b = bal, r = apr / 100 / 12, m = 0, ti = 0;
+        if (pmt <= b * r + 0.5) return null;
+        while (b > 0.01 && m < 600) {
+          var intr = b * r;
+          var pay = Math.min(pmt, b + intr);
+          ti += intr;
+          b = b + intr - pay;
+          m++;
+        }
+        return { months: m, interest: ti };
+      }
+      function fmt(n) { return '$' + Math.round(n).toLocaleString('en-US'); }
+      function yrs(m) { return (m / 12).toFixed(1) + ' yrs (' + m + ' mo)'; }
+      function update() {
+        var bal = parseFloat(document.getElementById('cc-bal').value) || 5000;
+        var apr = parseFloat(document.getElementById('cc-apr').value) || 22.36;
+        var fix = parseFloat(document.getElementById('cc-fixed').value) || 200;
+        var mRes = simMin(bal, apr);
+        var fRes = simFixed(bal, apr, fix);
+        document.getElementById('cc-out-min').textContent = yrs(mRes.months) + ' · ' + fmt(mRes.interest) + ' interest';
+        if (!fRes) {
+          document.getElementById('cc-out-fix').textContent = 'Payment too low to cover interest';
+          document.getElementById('cc-out-save').textContent = 'Raise fixed payment above ' + fmt(bal * apr / 100 / 12 + 5) + '/mo';
+          return;
+        }
+        document.getElementById('cc-out-fix').textContent = yrs(fRes.months) + ' · ' + fmt(fRes.interest) + ' interest';
+        var savedInt = Math.max(0, mRes.interest - fRes.interest);
+        var savedMo = Math.max(0, mRes.months - fRes.months);
+        document.getElementById('cc-out-save').textContent = fmt(savedInt) + ' saved · ' + (savedMo / 12).toFixed(1) + ' years faster';
+      }
+      ['cc-bal', 'cc-apr', 'cc-fixed'].forEach(function (id) {
+        document.getElementById(id).addEventListener('input', update);
+      });
+      update();
+    })();
+  </script>
+</body>
+</html>
